@@ -1,0 +1,15 @@
+{
+  "labels":[
+    "add_to_cart",
+    "ask_product_details",
+    "checkout",
+    "fallback_out_of_scope",
+    "filter_by_price",
+    "greet",
+    "remove_from_cart",
+    "search_product",
+    "view_cart"
+  ],
+  "threshold":0.0,
+  "positive_label":null
+}
